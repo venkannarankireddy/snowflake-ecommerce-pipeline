@@ -1,0 +1,13 @@
+customer_id,customer_name,email,city,registration_date
+C001,Ravi Kumar,ravi@example.com,Hyderabad,2026-11-01
+C002,Sita Rao,sita@example.com,Vijayawada,2026-11-03
+C003,Arjun Reddy,,Bhimavaram,2026-11-05
+C004,  Meena Sharma  ,meena@example.com, visakhapatnam ,2026-11-08
+C005,Kiran Patel,KIRAN@EXAMPLE.COM,Mumbai,2026-11-10
+C006,Anjali Das,anjali@example.com,Kolkata,2026-11-12
+C007,Nikhil Jain,nikhil@example.com,Bengaluru,2026-11-15
+C008,Priya Singh,priya@example.com,Delhi,2026-11-18
+C002,Sita Rao,sita@example.com,Vijayawada,2026-11-03
+C009,Rahul Verma,invalid-email,Pune,2026-11-20
+,Lakshmi Devi,lakshmi@example.com,Guntur,2026-11-21
+C010,,unknown@example.com,Chennai,2026-11-22

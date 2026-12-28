@@ -1,0 +1,6 @@
+product_id,product_name,price,stock_quantity
+T001,Wireless Mouse,799,12
+T002,USB Cable,not_available,20
+T003,Notebook,350,unknown
+T004,Water Bottle,499,15
+T005,Desk Lamp,-150,10
